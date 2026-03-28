@@ -40,6 +40,9 @@ print("🌬️ Tecnología Eólica:")
 print(f"Promedio Velocidad del Viento: {eolica_prom_viento:.2f} m/s")
 print(f"Máxima Velocidad del Viento: {eolica_max_viento:.2f} m/s\n")
 
+print("===== FIN DEL REPORTE =====")
+
+
 diccionaro = {
     "Solar": {
     "Radiacion" : {"Promedio": solar_prom_rad, 
@@ -53,30 +56,24 @@ diccionaro = {
         }
     }
 }
-papa = (f"hola", diccionaro["Solar"]["Radiacion"].keys())
-print(tuple(diccionaro))
-print(diccionaro)
+#tomamos las keys
+#print(tuple(diccionaro))
 
-imprimir = (tuple(diccionaro))              
+#le asignamos a una variable nuestras keys
+imprimir = str(tuple(diccionaro))              
+imprimir1= str(tuple(diccionaro["Solar"]))
+imprimir2= str(tuple(diccionaro["Eolica"]))
+suma = imprimir1 + f"{"":~^5}" + imprimir2
+print(suma)
 
-print(type(imprimir))
+def txt_upperr(*texts):
+    for _ in texts:
+        print(f"{_:~^40}")
 
-lista = ["cosa","cosas"]
 def txt_upper(*texts):
-    for tex in texts:
-        print(tex.upper())
+    for _ in texts:
+        print(f"{_:~^100}")
 
-txt_upper()
-
-
-
-"""
-holaa="hola"
-hola={}
-tal="tal"
-diccionario = {hola: {holaa: tal}} 
-print(diccionario)
-print(hola)
-
-"""
-print("===== FIN DEL REPORTE =====")
+txt_upper("| Energias |")
+txt_upper(imprimir)
+txt_upper(suma)
