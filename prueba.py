@@ -1,3 +1,11 @@
+import random
+# Cantidad de datos simulados
+n = 20
+
+# Generar datos climáticos simulados
+temperatura = [random.uniform(20, 35) for _ in range(n)]   # °C
+viento = [random.uniform(2, 15) for _ in range(n)]         # m/s
+radiacion = [random.uniform(200, 1000) for _ in range(n)]  # W/m2
 
 # Funciones para calcular promedio y máximo
 def promedio(lista):
